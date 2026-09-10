@@ -1,34 +1,36 @@
 # Achievements
 
-A work in progress.
+The journey has started — and the first milestones have been reached.
 
-> **Upcoming achievements**
+> **Recent achievements**
 
 ```text
 ┌──────────────────────────────────────────────┐
 │                                              │
-│              🚀 UPCOMING                     │
+│              🏆 ACHIEVEMENTS                 │
 │                                              │
 │       The journey has just started.          │
 │                                              │
-│   🏆 Competition Rankings                    │
-│   🐛 More Valid Findings                     │
-│   🔍 Public Audit Reports                    │
-│   🧠 Advanced Security Research              │
+│   🐛 9 Valid Findings                        │
+│   💀 First Critical Finding                  │
+│   🔥 First High Severity Findings            │
+│   🏆 First Audit Competition Finding         │
+│   🔍 7 Valid Duplicate Findings              │
 │                                              │
-│              Stay tuned...                   │
+│              More to come...                 │
 │                                              │
 └──────────────────────────────────────────────┘
-```
 
 ### Roadmap
 
 | Achievement                      | Status      |
 | -------------------------------- | ----------- |
-| First Valid Bug Bounty Findings  | ✅ Completed |
-| First Public Competition Ranking | 🔜 Upcoming |
-| First High / Critical Finding    | 🔜 Upcoming |
+| First Valid Bug Bounty Findings  | ✅ Completed|
+| First Public Competition Ranking | ✅ Completed|
+| First High / Critical Finding    | ✅ Completed|
 | First Public Audit Report        | 🔜 Upcoming |
 | Top Competition Ranking          | 🔜 Upcoming |
+| 10 + Valid Findings              | 🔜 Upcoming |
+| First Private Audit              | 🔜 Upcoming |
 
 More achievements will be added as the journey continues.
